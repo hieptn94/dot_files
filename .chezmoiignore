@@ -1,0 +1,6 @@
+.config/chezmoi
+.config/configstore
+.config/gcloud
+.config/mise
+.config/simple-update-notifier
+.config/tmuxinator

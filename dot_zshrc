@@ -6,6 +6,7 @@ plugins=(
   git
   fzf
   zsh-autosuggestions
+  zsh-helix-mode
 )
 
 source $ZSH/oh-my-zsh.sh
@@ -21,3 +22,16 @@ source ~/.zsh/catppuccin_mocha-zsh-syntax-highlighting.zsh
 
 # brew install zsh-syntax-highlighting
 source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+# pnpm
+export PNPM_HOME='/Users/hieptn94/Library/pnpm'
+case ":$PATH:" in
+  ":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
+
+# lldb
+export LDFLAGS=-L/opt/homebrew/opt/lldb/lib
+export CPPFLAGS=-I/opt/homebrew/opt/lldb/include
+export PATH=/opt/homebrew/opt/lldb/bin:$PATH

@@ -1,0 +1,11 @@
+font-size = 16
+font-family = "FiraCode Nerd Font"
+font-thicken = "true"
+theme = Catppuccin Frappe
+
+keybind = alt+d=unbind
+keybind = alt+s=unbind
+keybind = super+d=unbind
+keybind = super+s=unbind
+
+macos-option-as-alt = left

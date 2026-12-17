@@ -1,0 +1,55 @@
+[language-server.ts7]
+command = "tsc"
+args = ["--lsp", "--stdio"]
+
+[language-server.ts7.config.typescript]
+updateImportsOnFileMove.enabled = "always"
+suggest.completeFunctionCalls = true
+inlayHints.parameterNames.enabled = "all"
+inlayHints.parameterTypes.enabled = true
+inlayHints.variableTypes.enabled = true
+inlayHints.propertyDeclarationTypes.enabled = true
+inlayHints.functionLikeReturnTypes.enabled = true
+inlayHints.enumMemberValues.enabled = true
+preferences.importModuleSpecifier = "non-relative"
+preferences.importModuleSpecifierEnding = "auto"
+
+[language-server.tailwindcss-ls]
+command = "tailwindcss-language-server"
+args = ["--stdio"]
+
+[language-server.tailwindcss-ls.config.tailwindCSS]
+classFunctions = ["tv", "cn", "cva", "cx"]
+classAttributes = ["class", "className", "classNames", ".*Classes.*"]
+experimental.classRegex = [
+  ["tv\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"],
+  ["[a-zA-Z0-9_-]+:\\s*[\"'`]([^\"'`]*)[\"'`]"]
+]
+
+[[language]]
+name = "typescript"
+auto-format = true
+language-servers = ["ts7", "tailwindcss-ls"]
+
+[[language]]
+name = "tsx"
+auto-format = true
+language-servers = ["ts7", "tailwindcss-ls"]
+
+[language-server.oxfmt-language-server]
+command = "oxfmt"
+args = ["--lsp"]
+
+[language-server.oxlint-language-server]
+command = "oxlint"
+args = ["--lsp"]
+
+[[language]]
+name = "typescript"
+auto-format = true
+language-servers = ["ts7", "tailwindcss-ls", "oxfmt-language-server", "oxlint-language-server"]
+
+[[language]]
+name = "tsx"
+auto-format = true
+language-servers = ["ts7", "tailwindcss-ls", "oxfmt-language-server", "oxlint-language-server"]

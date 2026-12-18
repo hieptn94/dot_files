@@ -2,6 +2,16 @@ export ZSH="$HOME/.oh-my-zsh"
 
 ZSH_THEME="agnoster"
 
+ZHM_CURSOR_NORMAL=$'\e[0m\e[2 q\e]12;#f2d5cf\a'
+ZHM_CURSOR_SELECT=$'\e[0m\e[2 q\e]12;#f2d5cf\a'
+ZHM_CURSOR_INSERT=$'\e[0m\e[1 q\e]12;#f2d5cf\a'
+
+ZHM_STYLE_SELECTION="fg=#c6d0f5,bg=#44495d"
+
+ZHM_STYLE_CURSOR_SELECT="fg=#232634,bg=#f2d5cf"
+ZHM_STYLE_CURSOR_INSERT="fg=#232634,bg=#f2d5cf"
+
+
 plugins=(
   git
   fzf

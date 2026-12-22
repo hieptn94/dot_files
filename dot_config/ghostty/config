@@ -9,3 +9,6 @@ keybind = super+d=unbind
 keybind = super+s=unbind
 
 macos-option-as-alt = left
+
+cursor-style = block
+shell-integration-features = no-cursor
